@@ -1,0 +1,130 @@
+/* ----- Top bar (blue tabs) ----- */
+.top-bar {
+  background-color: #2b6cb8;
+  padding: 0;
+}
+
+.top-bar .nav-link {
+  color: white;
+  font-size: 18px;
+  padding: 16px 26px;
+}
+
+.top-bar .nav-link:hover {
+  color: rgb(250, 163, 3);
+}
+
+.top-bar .active {
+  background-color: white;
+  color: #555;
+}
+
+/* ----- Second row (logo, name, dropdowns) ----- */
+.header-bar {
+  background-color: white;
+  padding: 14px 20px;
+}
+
+.header-bar .navbar-brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f5fae;
+  margin-right: 50px;
+}
+
+.header-bar img {
+  height: 70px;
+  width: auto;
+  margin-right: 14px;
+}
+
+.header-bar .nav-link {
+  font-size: 18px;
+  color: #555;
+}
+/* ----- Slider ----- */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+
+/* ----- Welcome banner ----- */
+.banner {
+  background-color: #eaf1fb;
+  color: #0b4a9e;
+}
+/* ----- Hot Offers cards ----- */
+.section-title {
+  color: #0b4a9e;
+  border-bottom: 2px solid #0b4a9e;
+  padding-bottom: 8px;
+}
+
+.card-img-top {
+  height: 400px;
+  object-fit: cover;
+}
+/* ----- Footer ----- */
+.site-footer {
+  background-color: #0b4a9e;
+  color: white;
+  padding-top: 50px;
+  margin-top: 50px;
+}
+
+.site-footer h5 {
+  margin-bottom: 18px;
+  border-bottom: 2px solid #ff8c00;
+  padding-bottom: 8px;
+}
+
+.site-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #ff8c00;
+}
+
+.footer-bottom {
+  background-color: #08397a;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 30px;
+}
+/* ----- Social media icons ----- */
+.social-icons {
+  margin-right: 20px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 22px;
+  margin-right: 14px;
+}
+
+.social-icons a:hover {
+  color: #ff8c00;
+}
+/* ----- About page picture ----- */
+.about-picture {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+/* ----- Contact cards ----- */
+.contact-card i {
+  font-size: 40px;
+  color: #0b4a9e;
+}
+
+.contact-card:hover {
+  border-color: #ff8c00;
+}
+
+/* about pic */
+.about-pic {
+  width: 100%;
+  height: auto;
+}

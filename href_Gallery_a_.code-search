@@ -1,0 +1,54 @@
+# Query: href="#">Gallery</a>
+# ContextLines: 1
+
+11 results - 6 files
+
+about.html:
+   30              <li class="nav-item">
+   31:               <a class="nav-link" href="#">Gallery</a>
+   32              </li>
+
+  162            <li class="mb-2"><a href="about.html">About</a></li>
+  163:           <li class="mb-2"><a href="#">Gallery</a></li>
+  164            <li class="mb-2"><a href="#">Brands</a></li>
+
+index.html:
+  236            <li class="mb-2"><a href="about.html">About</a></li>
+  237:           <li class="mb-2"><a href="#">Gallery</a></li>
+  238            <li class="mb-2"><a href="#">Brands</a></li>
+
+news.html:
+   30              <li class="nav-item">
+   31:               <a class="nav-link" href="#">Gallery</a>
+   32              </li>
+
+  199            <li class="mb-2"><a href="about.html">About</a></li>
+  200:           <li class="mb-2"><a href="#">Gallery</a></li>
+  201            <li class="mb-2"><a href="#">Brands</a></li>
+
+phones.html:
+   30              <li class="nav-item">
+   31:               <a class="nav-link" href="#">Gallery</a>
+   32              </li>
+
+  180                <li class="mb-2"><a href="about.html">About</a></li>
+  181:               <li class="mb-2"><a href="#">Gallery</a></li>
+  182                <li class="mb-2"><a href="#">Brands</a></li>
+
+promotion.html:
+   30              <li class="nav-item">
+   31:               <a class="nav-link" href="#">Gallery</a>
+   32              </li>
+
+  182            <li class="mb-2"><a href="about.html">About</a></li>
+  183:           <li class="mb-2"><a href="#">Gallery</a></li>
+  184            <li class="mb-2"><a href="#">Brands</a></li>
+
+shop.html:
+   30              <li class="nav-item">
+   31:               <a class="nav-link" href="#">Gallery</a>
+   32              </li>
+
+  175            <li class="mb-2"><a href="about.html">About</a></li>
+  176:           <li class="mb-2"><a href="#">Gallery</a></li>
+  177            <li class="mb-2"><a href="#">Brands</a></li>
