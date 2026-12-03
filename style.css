@@ -128,3 +128,21 @@
   width: 100%;
   height: auto;
 }
+
+/* didn't work on mobile, so i had to fix */
+/* ----- Phone menu button  ----- */
+.top-bar .navbar-toggler {
+  border-color: white;
+}
+
+.top-bar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.header-bar .navbar-toggler {
+  border-color: #1f5fae;
+}
+
+.header-bar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%231f5fae' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
